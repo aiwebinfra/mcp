@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aiwebinfra": {
+      "type": "http",
+      "url": "https://mcp.aiwebinfra.com/mcp"
+    }
+  }
+}

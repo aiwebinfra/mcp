@@ -1,0 +1,24 @@
+name: aiwebinfra
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - website
+    - website-builder
+    - hosting
+    - cms
+    - remote
+about:
+  title: AiWebInfra
+  description: "Build, edit and run websites on AiWebInfra: pages, design, feed, shop, members and domains."
+  icon: https://www.aiwebinfra.com/assets/72e09bbf-a72d-4645-a719-fae0ebaa40f9
+remote:
+  transport_type: streamable-http
+  url: https://mcp.aiwebinfra.com/mcp
+oauth:
+  - provider: aiwebinfra
+    secret: aiwebinfra.personal_access_token
+    env: AIWEBINFRA_PERSONAL_ACCESS_TOKEN

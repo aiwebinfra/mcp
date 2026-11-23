@@ -1,0 +1,15 @@
+{
+  "name": "aiwebinfra",
+  "description": "Build, edit and run websites on AiWebInfra through its hosted MCP server (OAuth sign-in).",
+  "version": "1.0.0",
+  "author": {
+    "name": "AiWebInfra, LLC",
+    "url": "https://www.aiwebinfra.com"
+  },
+  "homepage": "https://www.aiwebinfra.com/connect/",
+  "repository": "https://github.com/aiwebinfra/mcp",
+  "license": "MIT",
+  "keywords": ["website", "website-builder", "mcp", "hosting", "blog", "shop", "seo"],
+  "logo": "./assets/icon-512.png",
+  "mcpServers": "./.mcp.json"
+}

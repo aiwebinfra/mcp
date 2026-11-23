@@ -1,0 +1,10 @@
+{
+  "name": "aiwebinfra",
+  "version": "1.0.0",
+  "description": "Build, edit and run websites on AiWebInfra through its hosted MCP server (OAuth sign-in).",
+  "mcpServers": {
+    "aiwebinfra": {
+      "httpUrl": "https://mcp.aiwebinfra.com/mcp"
+    }
+  }
+}

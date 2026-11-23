@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.aiwebinfra/aiwebinfra",
+  "title": "AiWebInfra",
+  "description": "Build, edit and run websites on AiWebInfra: pages, design, feed, shop, members and domains.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.aiwebinfra.com",
+  "icons": [
+    {
+      "src": "https://www.aiwebinfra.com/assets/72e09bbf-a72d-4645-a719-fae0ebaa40f9",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.aiwebinfra.com/mcp"
+    }
+  ]
+}
