@@ -2,9 +2,10 @@
 
 [![AiWebInfra MCP connector](https://glama.ai/mcp/connectors/com.aiwebinfra/aiwebinfra/badges/score.svg)](https://glama.ai/mcp/connectors/com.aiwebinfra/aiwebinfra)
 
-AiWebInfra builds and hosts websites. Its **hosted** MCP server lets an AI agent create a site from a
-description, edit pages, design, blog posts, a small shop and members-only pages, and publish when the
-person says so.
+AiWebInfra builds and hosts websites. Its **hosted** MCP server lets an AI agent start a site from a finished
+template, edit pages, design, blog posts, a small shop and members-only pages, and publish changes when the person
+says so. A new site goes online when it is made, unless the person asks to keep it unpublished. Price and stock
+changes in the shop take effect at once.
 
 This repository holds the server's public metadata only (the listing, the logo and client manifests).
 The server itself is hosted; there is nothing to install or run.
@@ -18,7 +19,8 @@ The server itself is hosted; there is nothing to install or run.
 | Sign-in | OAuth 2.1 in the browser (dynamic client registration, PKCE). Sign in with Google or an email and password; a new account can be made on the same page. The Free plan needs no card. |
 | Setup for each client | https://www.aiwebinfra.com/connect/ |
 
-Other addresses on the same server: `/mcp/all` (every tool listed by name, for clients with tool search),
+`/mcp` lists the everyday tools; `aiwebgen_load_tools {all: true}` lists every tool and which call runs it.
+Other addresses on the same server: `/mcp/{area}` (one area's tools by name, for example `/mcp/store`),
 `/mcp/readonly` (nothing can be changed), `/mcp/lite` (no plans, billing, domain purchase or checkout links).
 
 ## What it does

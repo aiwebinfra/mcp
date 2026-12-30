@@ -20,9 +20,10 @@ and no environment variable.
    `Sign-in required` means the client has no token: reconnect so the sign-in page opens. Any other answer about
    sign-in or the account: pass the server's words on to the person and stop.
 
-Other addresses on the same server, one sign-in for all: `/mcp/all` (every tool by name, for clients with tool
-search), `/mcp/readonly` (nothing can be changed), `/mcp/lite` (no plans, billing, domain purchase or checkout links;
-the address ChatGPT uses).
+`/mcp` lists the everyday tools; `aiwebgen_load_tools {all: true}` lists every tool and which call runs it. Other
+addresses on the same server, one sign-in for all: `/mcp/{area}` (one area's tools by name, for example
+`/mcp/store`), `/mcp/readonly` (nothing can be changed), `/mcp/lite` (no plans, billing, domain purchase or checkout
+links; the address ChatGPT uses).
 
 Step-by-step help for each client: https://www.aiwebinfra.com/connect/ · Support: support@aiwebinfra.com ·
 Privacy: https://www.aiwebinfra.com/privacy/
