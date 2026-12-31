@@ -19,6 +19,8 @@ The server itself is hosted; there is nothing to install or run.
 | Sign-in | OAuth 2.1 in the browser (dynamic client registration, PKCE). Sign in with Google or an email and password; a new account can be made on the same page. The Free plan needs no card. |
 | Setup for each client | https://www.aiwebinfra.com/connect/ |
 
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=AiWebInfra&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.aiwebinfra.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
 `/mcp` lists the everyday tools; `aiwebgen_load_tools {all: true}` lists every tool and which call runs it.
 Other addresses on the same server: `/mcp/{area}` (one area's tools by name, for example `/mcp/store`),
 `/mcp/readonly` (nothing can be changed), `/mcp/lite` (no plans, billing, domain purchase or checkout links).
