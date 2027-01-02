@@ -3,11 +3,11 @@
 AiWebInfra's MCP server is **hosted**: there is nothing to clone, build, install or run, no Docker image, no API key
 and no environment variable.
 
-1. Add one remote server to the client's MCP settings. Name it `aiwebgen` (AiWebInfra's own answers refer to the
+1. Add one remote server to the client's MCP settings. Name it `aiwebinfra` (AiWebInfra's own answers refer to the
    server by this name; an app that asks for a display name can show "AiWebInfra"). For Cline:
 
    ```json
-   { "mcpServers": { "aiwebgen": { "type": "streamableHttp", "url": "https://mcp.aiwebinfra.com/mcp" } } }
+   { "mcpServers": { "aiwebinfra": { "type": "streamableHttp", "url": "https://mcp.aiwebinfra.com/mcp" } } }
    ```
 
    Other clients: the same address, transport Streamable HTTP (`"http"`, `"streamable-http"` or
